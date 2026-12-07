@@ -142,6 +142,7 @@
 		}
 		@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
 	</style>
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
 	<input class="theme-toggle-input" type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
@@ -155,6 +156,7 @@
 				<li><a href="#attractions">Attractions</a></li>
 				<li><a href="#food">Food &amp; Lifestyle</a></li>
 				<li><a href="#gallery">Gallery</a></li>
+				<li><a href="#location-map">Map</a></li>
 			</ul>
 			<label class="theme-toggle-label" for="theme-toggle">
 				<span class="night-label">🌙 Night</span>
@@ -356,6 +358,22 @@
 			</div>
 		</section>
 	</main>
+	<section id="location-map" class="map-section">
+		<div class="container">
+			<h2>Explore Wolayta Sodo on the Map</h2>
+			<p class="map-subtitle">Located in Southern Ethiopia at the foot of Mount Damota.</p>
+			<div class="map-frame">
+				<iframe
+					src="https://maps.google.com/maps?q=Wolayta%20Sodo%2C%20Ethiopia&amp;output=embed"
+					title="Map of Wolayta Sodo, Ethiopia"
+					loading="lazy"
+					referrerpolicy="no-referrer-when-downgrade"
+					allowfullscreen>
+				</iframe>
+			</div>
+			<a class="map-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Wolayta+Sodo%2C+Ethiopia" target="_blank" rel="noopener noreferrer">Get directions in Google Maps</a>
+		</div>
+	</section>
 	<footer><p>© 2026 yonasaberaassignment · Discovering Wolayta Sodo, Ethiopia</p></footer>
 </body>
 </html>
