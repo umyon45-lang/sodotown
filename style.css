@@ -142,6 +142,7 @@ body:has(#theme-toggle:checked) .attraction-list li {
 }
 
 body:has(#theme-toggle:checked) .mountain-photos figure,
+body:has(#theme-toggle:checked) .hotel-photos figure,
 body:has(#theme-toggle:checked) .university-photos figure,
 body:has(#theme-toggle:checked) .market-photos figure,
 body:has(#theme-toggle:checked) .historic-photos figure,
@@ -522,6 +523,7 @@ p {
 }
 
 .mountain-photos,
+.hotel-photos,
 .historic-photos,
 .food-photos {
   display: flex;
@@ -530,6 +532,7 @@ p {
 }
 
 .mountain-photos figure,
+.hotel-photos figure,
 .historic-photos figure,
 .food-photos figure {
   width: calc((100% - 1.5rem) / 3);
@@ -539,6 +542,7 @@ p {
 }
 
 .mountain-photos img,
+.hotel-photos img,
 .historic-photos img {
   display: block;
   width: 100%;
@@ -550,11 +554,29 @@ p {
   height: 130px;
 }
 
+.hotel-photos {
+  gap: 15px;
+}
+
+.hotel-photos figure {
+  width: calc((100% - 30px) / 3);
+}
+
+.hotel-photos img {
+  height: 130px;
+  object-position: center 30%;
+}
+
+.hotel-photos figure:last-child img {
+  object-position: center center;
+}
+
 .historic-photos img {
   height: 155px;
 }
 
 .mountain-photos figcaption,
+.hotel-photos figcaption,
 .historic-photos figcaption,
 .food-photos figcaption,
 .university-photos figcaption,
@@ -822,6 +844,7 @@ footer p {
   .history-photo-grid,
   .attraction-list,
   .mountain-photos,
+  .hotel-photos,
   .university-photos,
   .market-photos,
   .historic-photos,
@@ -831,6 +854,7 @@ footer p {
   }
 
   .mountain-photos figure,
+  .hotel-photos figure,
   .university-photos figure,
   .market-photos figure,
   .historic-photos figure,
@@ -850,6 +874,14 @@ footer p {
   }
 
   #culture .cards-grid .card {
+    width: 100%;
+  }
+
+  .hotel-photos {
+    flex-direction: column;
+  }
+
+  .hotel-photos figure {
     width: 100%;
   }
 }
