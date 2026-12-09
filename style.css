@@ -335,7 +335,7 @@ p {
 
 .stat-img {
   width: 100%;
-  height: 120px;
+  height: 150px;
   margin-top: .85rem;
   border-radius: 6px;
   object-fit: cover;
@@ -396,7 +396,7 @@ p {
 .history-photo img {
   display: block;
   width: 100%;
-  height: 130px;
+  height: 160px;
   border-radius: 5px;
   object-fit: cover;
 }
@@ -551,7 +551,7 @@ p {
 }
 
 .mountain-photos img {
-  height: 130px;
+  height: 165px;
 }
 
 .hotel-photos {
@@ -563,7 +563,7 @@ p {
 }
 
 .hotel-photos img {
-  height: 130px;
+  height: 165px;
   object-position: center 30%;
 }
 
@@ -572,7 +572,7 @@ p {
 }
 
 .historic-photos img {
-  height: 155px;
+  height: 185px;
 }
 
 .mountain-photos figcaption,
@@ -613,7 +613,7 @@ p {
 
 .university-photos img {
   max-width: 560px;
-  height: 185px;
+  height: 210px;
 }
 
 .university-photos figure:first-child img {
@@ -622,7 +622,7 @@ p {
 }
 
 .market-photos img {
-  height: 165px;
+  height: 190px;
 }
 
 .food-photos img {
@@ -634,7 +634,7 @@ p {
 }
 
 .food-photos.sodo-photos img {
-  height: 130px;
+  height: 165px;
   object-fit: cover;
 }
 
@@ -652,14 +652,14 @@ p {
   background: var(--soft);
 }
 
-.gallery-grid figure:nth-child(3) {
+.gallery-grid .gallery-video {
   width: 100%;
 }
 
 .gallery-grid img {
   display: block;
   width: 100%;
-  height: 230px;
+  height: 270px;
   object-fit: cover;
   object-position: center 20%;
   transition: transform .3s ease;
